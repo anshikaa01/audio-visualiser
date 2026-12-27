@@ -1,4 +1,6 @@
 body {
+    display: flex;
+    flex-direction: column;
     background: #e7e1e1;
     color: #5a4044;
     align-items: center;
