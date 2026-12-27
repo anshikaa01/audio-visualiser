@@ -1,0 +1,9 @@
+body {
+    background: #e7e1e1;
+    color: #5a4044;
+    align-items: center;
+    gap: 16px;
+    padding: 24px;
+    cursor: url("cursor.png"), auto;
+    text-align: center;
+}
